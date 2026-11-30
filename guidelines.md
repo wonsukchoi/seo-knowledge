@@ -2,6 +2,38 @@
 
 This file is updated weekly by an automated research agent. The most recent findings appear at the top.
 
+## Update: 2026-11-30
+
+### Sources Reviewed
+- [What Experts Say About AEO, GEO, and AI Search](https://gracker.ai/blog/what-experts-say-about-aeo-geo-and-ai-search) — synthesis of Neil Patel and other experts' positions on AEO vs GEO vs LLMO as distinct but layered strategies
+- [8 Answer Engine Optimization Best Practices for 2026](https://www.tapclicks.com/blog/answer-engine-optimization-best-practices) — answer-first structure, self-contained blocks, and schema recommendations
+- [Answer Engine Optimization Best Practices: The 2026 Guide](https://blog.hubspot.com/marketing/answer-engine-optimization-best-practices) — HubSpot's AEO checklist emphasizing question-based headings, recency signals, and third-party credibility
+- [Generative Engine Optimization (GEO): Complete Guide and Best Practices (2026)](https://www.enrichlabs.ai/blog/generative-engine-optimization-geo-complete-guide-2026) — GEO fundamentals with Bing's official Webmaster Guidelines addition and Princeton GEO study findings
+- [The New Rules of GEO (Generative Engine Optimization)](https://pressfit.ai/blog/the-new-rules-of-geo-generative-engine-optimization-2026) — updated GEO rules covering AI crawler access, llms.txt debate, and FAQ schema status
+- [How to Optimize for Google AI Overviews in 2026](https://www.voctos.com/blog/how-to-optimize-google-ai-overviews/) — topic cluster strategy, answer-first structure, and freshness cadence for AIO inclusion
+- [How Content Structure Affects AI Citation Rates](https://machinerelations.ai/research/content-structure-ai-citation-rates-2026) — structural factors (heading hierarchy, section length, schema) and their measured impact on citation rates
+- [How to Structure Content for LLM Citations in 2026](https://tripleminds.co/blogs/strategies/how-to-structure-content-for-llm-citation/) — synthesis of 6 studies on content structure and LLM citation behavior including GEO-SFE findings
+- [AI Search Optimization 2026 Playbook](https://www.kunaldabi.com/guides/ai-search-optimization-2026-playbook/) — consolidated AEO/GEO/LLMO playbook with Neil Patel's framework attribution
+
+### Key AEO/GEO/AI Search Guidelines
+- Put a direct, self-contained answer (40–60 words) in the first paragraph of each section before any supporting detail — engines retrieve passages, not pages, and answers buried after introductions are skipped.
+- Use question-based H2/H3 headings that mirror the exact phrasing users type ("What does it cost?" not "Pricing models") — 68.7% of pages cited in AI answers used structured question heading hierarchies.
+- Keep each content section to 200–500 words; longer blocks get paraphrased by the engine rather than quoted, putting the engine's words in front of the reader instead of yours.
+- Add a sourced data point every 150–200 words; the Princeton GEO study found that adding statistics and citations can boost AI visibility by up to 40%, and the University of Tokyo GEO-SFE study (March 2026) found 17.3% improvement from structural optimization alone.
+- Ensure answers are in server-rendered HTML, not JavaScript-only: OAI-SearchBot, PerplexityBot, and Google-Extended crawl before JavaScript executes, so a JS-rendered answer paragraph is effectively invisible.
+- Do not block GPTBot, ClaudeBot, PerplexityBot, or Google-Extended in robots.txt — blocking a retrieval crawler removes the site from the AI answer entirely, not just from training.
+- Use Article schema and dateModified markup; FAQ rich results were removed by Google in May 2026, so FAQPage schema is now optional rather than a citation guarantee — don't rely on it for visibility.
+- Build a topic cluster: one pillar page plus 8–12 interlinked supporting pieces each covering a sub-question, since AI systems use query fan-out to split one prompt into related sub-questions and reward pages that answer the supporting ones.
+- Refresh key pages every 30–90 days and update dateModified schema; AI systems weight recency heavily and stale statistics are a common rejection signal.
+- Include named authors with credentials and first-hand or original research; thin or summarized content is consistently passed over in favor of pages with expertise signals and verifiable sourcing.
+- Build topical authority through earned mentions on third-party sites (correlation 0.664 with AI Overview visibility per Ahrefs data) — the outreach queue and the AI visibility program are the same queue.
+- Treat AEO and GEO as layers on top of SEO, not replacements: Google's 2026 guidance explicitly states GEO is "still SEO" and no special schema.org markup is needed beyond standard structured data for traditional search.
+
+### Notable Insight This Week
+Bing's decision to add GEO to its official Webmaster Guidelines is the clearest signal yet that answer engine and generative engine optimization are transitioning from practitioner frameworks into platform-enforced expectations. The practical implication is narrower than the marketing around it: the structural work (direct answers at the top of each section, question-based headings, server-rendered content, sourced facts, clean heading hierarchy) is the same whether the goal is an AI Overview citation, a Perplexity result, or a traditional featured snippet. What shifted this week is measurement confidence — AI-referred traffic remains under 1% of Google organic volume but converts at 3–4x the rate (Ahrefs reported 0.5% of traffic but 12.1% of signups), which means the channel is worth structuring for even before it scales. The actionable priority is content audit: identify which pages answer the question in their first sentence and which bury the answer after context, then fix the second group before adding new content. That single structural pass has the highest measured return of any currently testable GEO tactic.
+
+---
+
 ## Update: 2026-11-16
 
 ### Sources Reviewed
