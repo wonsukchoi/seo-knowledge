@@ -2,6 +2,38 @@
 
 This file is updated weekly by an automated research agent. The most recent findings appear at the top.
 
+## Update: 2026-12-07
+
+### Sources Reviewed
+- [What Experts Say About AEO, GEO, and AI Search](https://gracker.ai/blog/what-experts-say-about-aeo-geo-and-ai-search) — synthesis of Neil Patel's AEO/GEO framework and other practitioners' positions; attributes "SEO gets you ranked, AEO gets you quoted, GEO gets you generated" to Patel
+- [Neil Patel: GEO and AEO Still Run on Traditional SEO Fundamentals](https://www.youtube.com/shorts/EfEyX6cmzKI) — Patel video short confirming GEO/AEO build on existing SEO foundations, not replacing them
+- [AI Search Optimization 2026 Playbook](https://www.kunaldabi.com/guides/ai-search-optimization-2026-playbook/) — consolidated AEO/GEO/LLMO playbook documenting that topical authority is now the strongest on-page ranking factor and keyword density no longer correlates with rankings
+- [8 Answer Engine Optimization Best Practices for 2026](https://www.tapclicks.com/blog/answer-engine-optimization-best-practices) — answer-first structure, self-contained content blocks, and schema recommendations with freshness thresholds
+- [Answer Engine Optimization Best Practices — HubSpot](https://blog.hubspot.com/marketing/answer-engine-optimization-best-practices) — question-based headings, recency signals, and third-party credibility as AEO pillars
+- [GEO Guide 2026: Generative Engine Optimization](https://delos.so/blog/geo-generative-engine-optimization-guide-2026) — foundations of GEO, Bing's official addition of GEO to Webmaster Guidelines (February 2026), and AI crawler access best practices
+- [Generative Engine Optimization on Wikipedia](https://en.wikipedia.org/wiki/Generative_engine_optimization) — official positions from Google and Bing; Google's guide treats GEO as "still SEO," Bing added GEO definitions in February 2026
+- [AI Overviews Optimization 2026](https://seohq.github.io/ai-overviews-optimization-2026) — topic cluster strategy (5+ interlinked pieces), answer-first structure, E-E-A-T signals for AIO inclusion
+- [How Content Structure Affects AI Citation Rates](https://machinerelations.ai/research/content-structure-ai-citation-rates-2026) — structural factors (heading hierarchy, section length) and their impact on citation rates; October 2026 analysis found FAQ schema alone added no measurable citations
+- [How to Structure Content for AI Search (2026 Update)](https://geoaura.world/blog/content-structure-for-ai-search) — six formatting rules for AI-extractable content including answer-first openings, self-contained sections, and table/list formatting
+
+### Key AEO/GEO/AI Search Guidelines
+- Lead with a direct, self-contained answer of 40–60 words directly under each question heading before supporting detail — AI engines retrieve passages, not pages, and answers buried after introductions are routinely skipped.
+- Use question-phrased H2/H3 headings that mirror user query language (e.g., "What does it cost?" not "Pricing models") — a clear H1→H2→H3 hierarchy with question headings is the most consistently cited structural factor across GEO research.
+- Write self-contained sections of 200–500 words; engines chunk at that granularity and extract passages, so sections longer than ~500 words get paraphrased instead of quoted.
+- Include a verifiable, named-source data point roughly every 150–200 words; concrete numbers and cited statistics are significantly more quotable than vague claims.
+- Refresh key pages every 30–90 days and use dated qualifiers ("as of December 2026") on time-sensitive facts — content older than roughly 3 months may see AI citation rates drop.
+- Do not block GPTBot, ClaudeBot, PerplexityBot, or Google-Extended in robots.txt; blocking a retrieval crawler removes a page from AI answers entirely, not just from training.
+- Use Article schema with accurate dateModified; FAQ schema alone did not measurably lift citations in an October 2026 analysis — content quality and structure matter more than schema type.
+- Build topic clusters: one pillar page plus 5–12 interlinked supporting pieces, each answering a sub-question, since AI systems use query fan-out and reward sites that cover a topic's full semantic neighborhood.
+- Treat topical authority as the primary on-page ranking signal — Patel's cited research shows topical depth now outranks keyword density, which no longer correlates with AI visibility.
+- Ensure all answer content is server-rendered HTML, not JavaScript-only — OAI-SearchBot, PerplexityBot, and Google-Extended crawl before JavaScript executes.
+- Measure AI citation share and branded mentions across ChatGPT, Perplexity, and Google AI Overviews as a separate reporting layer alongside organic traffic — AI platforms drive under 1% of traffic but 9.7% of B2B revenue per Patel's data.
+- Treat AEO and GEO as layers on top of SEO: Google's 2026 guidance explicitly states GEO is "still SEO," and over 92% of AI Overview citations originate from pages already ranking in the top 10 organically.
+
+### Notable Insight This Week
+The most significant finding from this week's research is a revenue-traffic decoupling that changes how AI search should be prioritized. Neil Patel's data shows AI platforms account for less than 1% of website traffic but 9.7% of B2B revenue — a conversion multiplier of roughly 10x compared to conventional organic. This is consistent with earlier conversion data (Ahrefs: 0.5% of traffic, 12.1% of signups) and signals that AI-referred visitors are higher-intent, further along in their decision process, and more likely to act. At the same time, an October 2026 analysis finding no measurable lift from FAQ schema alone confirms that schema is a parsing aid, not a citation shortcut — the structural work (direct answers, self-contained sections, verifiable facts) is what drives citation, and schema labels what is already well-formatted. The combined implication: prioritize content structure and topical depth over schema additions, track AI citation share and revenue attribution alongside organic rankings, and treat the AEO/GEO workstream as a revenue program, not an experimental traffic channel.
+
+---
 ## Update: 2026-11-30
 
 ### Sources Reviewed
