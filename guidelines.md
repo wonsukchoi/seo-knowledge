@@ -2,6 +2,39 @@
 
 This file is updated weekly by an automated research agent. The most recent findings appear at the top.
 
+## Update: 2026-12-14
+
+### Sources Reviewed
+- [Answer Engine Optimization: AEO Strategies for 2026 — Neil Patel](https://neilpatel.com/blog/answer-engine-optimization/) — Patel's current framing: AEO, GEO, and LLMO are parallel layers on SEO, not replacements; Google's May 2026 Search Central guide confirms optimization for generative AI is "still SEO"
+- [AEO vs GEO vs LLMO: Are They All SEO? — Neil Patel](https://neilpatel.com/blog/aeo-vs-geo-vs-llmo/) — Google favors entities over pages; NP Digital's May 2026 survey of 500 marketers found 97% identified competing for AI inclusion as the most significant change in AI-driven search
+- [8 Answer Engine Optimization Best Practices for 2026 — TapClicks](https://www.tapclicks.com/blog/answer-engine-optimization-best-practices) — answer-first structure, self-contained content blocks under 150 words, sourced claims, and AI crawler access in robots.txt
+- [Answer Engine Optimization Techniques 2026 — Pepper](https://www.pepper.inc/blog/answer-engine-optimization-techniques/) — schema markup's importance is disputed; Pepper argues markup alone doesn't drive citations; Google's llms.txt and manual chunking guidance not used by its systems
+- [Answer Engine Optimization Trends 2026 — HubSpot](https://blog.hubspot.com/marketing/answer-engine-optimization-trends) — GA4 added an AI Assistant channel in May 2026; question-based headings, recency signals, and third-party credibility as AEO pillars
+- [Generative Engine Optimization — Wikipedia](https://en.wikipedia.org/wiki/Generative_engine_optimization) — Bing added GEO definitions to Webmaster Guidelines in February 2026; Google treats GEO as "still SEO" per May 2026 Search Central guide
+- [GEO Complete Guide 2026 — EnrichLabs](https://www.enrichlabs.ai/blog/generative-engine-optimization-geo-complete-guide-2026) — Bing and Google agree on answer-first, structured, topically authoritative content as the GEO baseline; every Search Console property has had a generative AI performance report since August 31, 2026
+- [How to Optimize for Google AI Overviews 2026 — LLM Pulse](https://llmpulse.ai/blog/optimize-for-google-ai-overviews/) — over 92% of AI Overview citations originate from pages already in the top 10 organic; content clusters of 5+ interlinked pieces sustain citation better than standalone pages
+- [How to Structure Content for LLM Citations — TripleMinds](https://tripleminds.co/blogs/strategies/how-to-structure-content-for-llm-citation/) — tables, lists, and structured comparison elements outperform prose-only content; clean sequential heading hierarchy reported to increase citation odds by 2.8x over flat structures
+- [How to Structure Content So AI Engines Extract and Cite It — AuthorityTech](https://authoritytech.io/blog/extractable-content-structure-ai-citations-2026) — JavaScript-only content is invisible to most AI crawlers including Perplexity's; server-side rendering is the prerequisite for AI extractability
+
+### Key AEO/GEO/AI Search Guidelines
+- Open every section with a direct, self-contained answer of 40–60 words under a question-phrased heading before any supporting detail — AI engines chunk pages at the section level and extract from the opening lines first; buried answers are skipped.
+- Use question-style H2/H3 headings that mirror natural user queries ("How do I optimize for AI Overviews?" not "Optimization Tactics") — heading text that restates the query as a question is the strongest single structural citation signal across all tested AI platforms.
+- Keep each section to 150–200 words as a standalone answer; self-contained blocks survive AI chunking and retrieval intact, while longer blocks get paraphrased or only partially cited.
+- Include a specific, named-source data point roughly every 150–200 words — concrete numbers with an inline source are significantly more quotable than vague assertions, and AI engines weight verifiable claims over approximations.
+- Allow OAI-SearchBot, PerplexityBot, ClaudeBot, and Google-Extended in robots.txt; blocking any retrieval crawler removes those pages from AI answers entirely with no error signal in Search Console.
+- Serve all answer content as server-rendered HTML — JavaScript-only content is invisible to most AI crawlers including PerplexityBot; this is a prerequisite for citation eligibility, not an optimization.
+- Use Article schema with an accurate dateModified; Google's May 2026 Search Central guide states structured data is not required for generative AI search and llms.txt files are not used by Google's systems — prioritize content structure and freshness over schema additions.
+- Refresh key pages every 30–90 days and add an explicit "as of [Month YYYY]" qualifier to time-sensitive statistics — AI platforms weight recency as an independent signal alongside content quality.
+- Build topic clusters of one pillar page plus 5–12 interlinked supporting pieces; single pages rarely sustain AI citation over time, while clusters with comprehensive semantic coverage earn and hold citation slots across multiple AI platforms.
+- Treat Google AI Overviews optimization as organic SEO: 92%+ of citations come from pages already in the top 10 organic, and Google's May 2026 guide states AI features run on the same ranking and quality systems as traditional search.
+- Track AI visibility using first-party tools: GA4's AI Assistant channel (live since May 2026) and Search Console's generative AI performance report (live globally since August 31, 2026) are now available at no cost and should replace traffic-inferred estimates.
+- Optimize for entities, not pages — Patel's current guidance says Google favors clearly defined entities with consistent descriptions across the web; entity records (About page, bios, LinkedIn, directory listings) are the fastest AI visibility lever.
+
+### Notable Insight This Week
+The most significant finding from this week's research is a convergence of platform signals that officially ends the "AEO/GEO vs. SEO" debate. Google's May 2026 Search Central guide states directly that "optimizing for generative AI search is optimizing for the search experience, and thus still SEO," Bing incorporated GEO definitions into its official Webmaster Guidelines in February 2026, and NP Digital's 500-marketer survey found 97% of respondents now identify AI inclusion as the defining change in search — but frame it as a parallel channel, not a replacement. At the measurement layer, practitioners now have two free first-party data sources they lacked even six months ago: Search Console's generative AI performance report (global since August 31, 2026) and GA4's AI Assistant channel (since May 2026). Together these close the measurement gap that made AI visibility feel speculative. The practical priority this week is to confirm both reporting layers are live and baseline-measured for every target site, then apply the structural pass that consistently moves the needle: answer in the first 40–60 words of each section, question-style headings, server-rendered HTML, and AI crawlers allowed — the same fundamentals Google has validated as sufficient for generative AI inclusion.
+
+---
+
 ## Update: 2026-12-07
 
 ### Sources Reviewed
