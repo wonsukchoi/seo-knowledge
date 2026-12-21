@@ -2,6 +2,37 @@
 
 This file is updated weekly by an automated research agent. The most recent findings appear at the top.
 
+## Update: 2026-12-21
+
+### Sources Reviewed
+- [Neil Patel — Answer Engine Optimization](https://neilpatel.com/blog/answer-engine-optimization/) — (via search snippets) SEO and GEO are complementary; Q&A formatting, schema, topical authority, consistent brand info to reduce hallucination risk
+- [HubSpot — AEO Best Practices 2026](https://blog.hubspot.com/marketing/answer-engine-optimization-best-practices) — build a question inventory from sales calls, People Also Ask and Search Console; 40–60 word answer-first openings; track citation share
+- [HubSpot — GEO Best Practices](https://blog.hubspot.com/marketing/generative-engine-optimization-best-practices) — GEO as an extension of SEO; answer each section's question concisely (<300 words)
+- [Similarweb — What Is GEO](https://aisearch.similarweb.com/blog/what-is-geo/) — blocking AI bots entirely is the first failure mode
+- [Business.com — What Is GEO](https://www.business.com/articles/what-is-generative-engine-optimization/) — claims Google published first official AI-features documentation in May 2026 (unverified against primary source)
+- [HubSpot — Optimize for AI Overviews](https://blog.hubspot.com/marketing/optimize-for-ai-overviews) — AIO optimization sits on top of SEO; lists/tables are quoted more than prose
+- [Search Engine Land — Optimize for AI Overviews guide](https://searchengineland.com/guide/how-to-optimize-for-ai-overviews) — AIO guide (surfaced in search; not fetched)
+- [HubSpot — Content formats that earn AI citations](https://blog.hubspot.com/marketing/content-structuring-themes-ai-search) — cites AirOps 2026 report: sequential heading hierarchy ~2.8x citation lift
+- [Animalz — 20 Techniques for Answer Engine Citation](https://animalz.co/blog/ai-aeo-answer-engine-citation) — reports Google deprecated HowTo structured data in Jan 2026; FAQPage and Article remain useful
+- [Search Engine Journal — Answer Engine Optimization](https://www.searchenginejournal.com/answer-engine-optimization/) — Q&A pairs easy to lift; GEO-16 framework ranks structured data among top citation predictors
+
+### Key AEO/GEO/AI Search Guidelines
+- Build a question inventory per funnel stage (sales calls, People Also Ask, Search Console queries) and give each question its own answer-first section.
+- Open each key section with a 40–60 word direct answer, then expand with bullets, numbered steps and comparison tables, which AI Overviews quote more than prose.
+- Use a strict sequential H1→H2→H3 hierarchy; AirOps data cited by HubSpot links it to ~2.8x higher citation likelihood.
+- Do not invest in HowTo schema (reportedly deprecated by Google in Jan 2026); keep Article (with accurate dateModified) and FAQPage where genuinely applicable.
+- Treat AEO/GEO as a layer on SEO: Google's position is that optimizing for AI features is still SEO, so rankings (top-10 pages are cited more often) remain a prerequisite.
+- Keep brand facts (name, offerings, profiles, pricing) consistent across your site and third-party profiles to lower AI hallucination risk about your brand.
+- Allow AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended) and serve key content in initial HTML, since many AI crawlers do not run JavaScript.
+- Build branded web mentions and presence on community/video platforms that AI Overviews frequently cite.
+- Track citation rate and brand mentions per page across ChatGPT, Perplexity and AI Overviews as a separate KPI from organic clicks.
+- Prefer information density over length; lengthy filler does not improve citation odds.
+
+### Notable Insight This Week
+Sources converge on one message: AEO/GEO is SEO extended, not replaced. The strongest evidence-backed levers are structural (answer-first passages, clean heading hierarchy, lists/tables, crawlable HTML) plus authority signals (branded mentions, consistent entity info), while schema alone is not a reliable lift and HowTo markup is reportedly deprecated. Caveat: most figures (2.8x lift, 60% zero-click, Google's May 2026 AI-features docs) come from vendor blogs or search snippets and should be verified against primary sources before acting on them.
+
+---
+
 ## Update: 2026-12-07
 
 ### Sources Reviewed
